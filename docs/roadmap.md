@@ -21,5 +21,3 @@ The **Autonomous Regression System** and **Release Risk Prediction System** — 
 An Enterprise Multi-Tenant AI Knowledge Platform is a natural stretch goal — see [Portfolio](portfolio.md#beyond-the-core-seven) — but is deliberately deferred so it doesn't dilute focus on the core eight months.
 
 ---
-
-*This is a template roadmap — swap in your own pacing, tools, or blueprint order to match where you're starting from.*
