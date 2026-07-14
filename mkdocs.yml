@@ -1,1 +1,42 @@
-site_name: My Docs
+site_name: AI-Native QA
+site_description: A practitioner's field guide to AI-Native Quality Engineering — where deep QA domain expertise meets applied AI.
+site_author: Anand Sitaram
+repo_url: https://github.com/anandsitaram/ai-native-qa
+repo_name: anandsitaram/ai-native-qa
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+
+nav:
+  - Home: index.md
+  - Approach: approach.md
+  - Portfolio: portfolio.md
+  - Roadmap: roadmap.md
+  - About: about.md
