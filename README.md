@@ -2,7 +2,7 @@
 
 A field guide to AI-Native Quality Engineering — approach, portfolio, and roadmap. Built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 
-📖 **Read it here :** `https://anandsitaram.github.io/ai-native-qa/`
+📖 **Read it here :** `[https://anandsitaram.github.io/ai-native-qa/](https://anandsitaram.github.io/ai-native-qa/)`
 
 ## Local development
 
