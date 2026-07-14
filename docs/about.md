@@ -1,14 +1,21 @@
-# About
+# About this guide
 
-**Anand Sitaram** — Senior SDET | Engineering AI-Native Test Automation | Always Learning, Always Solving.
+**AI-Native QA** is a field guide for QA and test-automation practitioners who want to build AI capability on top of their existing domain expertise, rather than starting over as generic AI engineers.
 
-12+ years in QA and test automation across web, mobile, and API testing, with deep experience in Playwright, Selenium, and WebAPI frameworks. Currently a Senior SDET, working on a deliberate pivot toward **AI-Native QA Architect / Enterprise Automation Architect** — building on QA domain depth rather than starting over as a generic AI engineer.
+It exists because most "AI in testing" content is written from the AI side looking in — prompt tutorials and agent-framework demos with no connection to how quality engineering actually works day to day. This guide starts from the other direction: real QA problems (flaky tests, defect triage, release risk, regression scope) first, AI tooling second.
 
-This site documents that pivot as it happens: the [approach](approach.md) behind it, the [portfolio](portfolio.md) of systems being built to prove it out, and the [roadmap](roadmap.md) driving the work.
+## Who this is for
 
-- GitHub: [anandsitaram](https://github.com/anandsitaram)
-- Python fundamentals in progress: [PythonSelfStudy](https://github.com/anandsitaram/PythonSelfStudy)
+- SDETs and automation engineers looking to add AI to their toolkit without abandoning their QA foundation
+- QA leads scoping what an "AI-Native QA" initiative could look like on their own team
+- Anyone evaluating whether a portfolio project idea is substantive enough to demonstrate real capability, not just a tech demo
 
----
+## How to use it
 
-*Have feedback or want to collaborate? Open an issue on this repo.*
+1. Read [Approach](approach.md) for the underlying thesis.
+2. Use [Portfolio](portfolio.md) as a menu of blueprint projects — pick ones relevant to your context.
+3. Use [Roadmap](roadmap.md) as a pacing template, not a fixed schedule.
+
+## Contributing
+
+This is meant to be forked and adapted. If you build one of the blueprints, extend the approach, or find a gap, open an issue or a PR.

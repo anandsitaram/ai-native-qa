@@ -14,7 +14,7 @@ AI-Native QA treats that instinct as the differentiator, and AI as the new tools
 
 ## What this rules out
 
-- Chasing an AI Engineer / MLOps title from scratch — that's a crowded lane with a large existing talent pool and no use for 12 years of QA context.
+- Chasing an AI Engineer / MLOps title from scratch — that's a crowded lane with a large existing talent pool and no natural use for years of accumulated QA context.
 - Treating AI tools as a novelty layer on top of unchanged testing practices (an LLM that writes test cases nobody reviews for coverage gaps isn't AI-Native QA, it's a faster way to generate bad tests).
 
 ## What this looks like in practice

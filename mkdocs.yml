@@ -1,8 +1,5 @@
 site_name: AI-Native QA
 site_description: A practitioner's field guide to AI-Native Quality Engineering — where deep QA domain expertise meets applied AI.
-site_author: Anand Sitaram
-repo_url: https://github.com/anandsitaram/ai-native-qa
-repo_name: anandsitaram/ai-native-qa
 
 theme:
   name: material
